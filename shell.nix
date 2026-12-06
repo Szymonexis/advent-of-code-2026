@@ -11,7 +11,7 @@ pkgs.mkShell {
     zsh
 
     # [python]:
-    (python315.withPackages (pp: [
+    (python3.withPackages (pp: [
       pp.pandas
       pp.requests
       pp.numpy
